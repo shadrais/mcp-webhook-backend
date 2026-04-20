@@ -1,0 +1,12 @@
+# Nixpacks config used by Dokploy's default build system.
+# Keeps the deploy one-click: Dokploy reads package.json + this file,
+# installs deps, and runs `npm start`. No Dockerfile required.
+
+[phases.setup]
+nixPkgs = ["nodejs_20"]
+
+[phases.install]
+cmds = ["npm ci --omit=dev || npm install --omit=dev"]
+
+[start]
+cmd = "npm start"

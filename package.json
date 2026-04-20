@@ -1,0 +1,30 @@
+{
+  "name": "mcp-webhook-backend",
+  "version": "1.0.0",
+  "description": "Webhook logging backend for the 11Labs MCP. Captures every inbound webhook request (headers, body, query, method, URL, timing) into MongoDB and daily append-only log files so we can analyze the payload shape before building the real webhook logic.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "webhook",
+    "logger",
+    "elevenlabs",
+    "11labs",
+    "mcp",
+    "mongodb",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0"
+  }
+}
